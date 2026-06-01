@@ -50,7 +50,16 @@ description: "Study Notes"
 | **Built by** | You or community | Anthropic, providers, community | Anthropic or third parties | Claude automatically | You |
 | **Best for** | Repeatable workflows, style guides | GitHub, Slack, databases, live APIs | Pre-built domain toolkits | Large parallel tasks | Logging, validation, guardrails, automation triggers |
 
-
+---
 ---
 
+## The four kind of skills:
+
+- **Instructions:** What to do, when to do, and how to do
+- **Assets:** The raw materials to use
+- **References:** Examples
+- **Scripts:** 
+
+---
+---
 
