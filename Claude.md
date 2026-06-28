@@ -1,5 +1,5 @@
 ---
-title: "Claude Code"
+title: "Claude"
 author: "Aman Jindal"
 description: "Study Notes"
 ---
