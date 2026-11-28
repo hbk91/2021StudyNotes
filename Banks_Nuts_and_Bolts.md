@@ -378,8 +378,7 @@ For banks, this mainly comes from **changes in fair value of securities**, but c
 | **Step** | **Description** | **Impact on Deal Math** |
 |-----------|------------------|--------------------------|
 | **1️⃣** | Target’s AFS portfolio holds unrealized losses in AOCI. | TBV already reduced by AOCI. |
-| **2️⃣
-** | Acquirer revalues securities to fair value at closing. | AOCI is wiped out; replaced by fair-value “mark.” |
+| **2️⃣** | Acquirer revalues securities to fair value at closing. | AOCI is wiped out; replaced by fair-value “mark.” |
 | **3️⃣** | Mark is amortized (GAAP term) / accreted (economic term) into income over time. | Reduces Day-1 TBV dilution; boosts NII over time. |
 | **4️⃣** | Analysts explicitly include this in merger models. | Captures both capital and earnings effects. |
 
